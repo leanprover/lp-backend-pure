@@ -15,17 +15,17 @@ open Lake DSL
 -/
 
 require LPCore from git "https://github.com/leanprover/lp-core" @
-  "8b6d241bc84e54357aa6628f1b18ff795d53de7e"
+  "e4fee1520c35548854cff01f7a803dc6e72ab42a"
 
 require LPTactic from git "https://github.com/leanprover/lp-tactic" @
-  "86634295a1fa2b45110a680215e208b16f40cd33"
+  "c268ec61132ef38a2beb51656d65c4c7fb8475e2"
 
 -- `LPVerify` is only used by the test suite (to re-check
 -- certificates the backend produces). It is reachable transitively
 -- through `LPTactic`'s lake-manifest, but listing it explicitly
 -- keeps the test target's intent obvious.
 require LPVerify from git "https://github.com/leanprover/lp-verify" @
-  "1131b0a11c683d4833cd735c83157a32952ad3aa"
+  "56a1a4ad85f388a83b8f0ed2aed3cc7528117de3"
 
 package LPBackendPure
 
